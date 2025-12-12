@@ -1,0 +1,54 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+
+}
+
+body {
+  background-color: #6f777d;
+  font-family: 'Georgia', sans-serif;
+}
+
+h1 {
+  margin: 30px;
+  text-shadow: 5px 0 #778a84;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #081e2f;
+}
+
+h2, h3 {
+  margin: 30px;
+  font-size: 1rem;
+  font-weight: 300;
+  color: #0e3b4d;
+}
+
+p {
+  color: #71dfbb;
+}
+
+img {
+  width: 80%;
+  background-color: #aee5ce;
+  border-radius: 30%;
+  mix-blend-mode: hard-light;
+}
+
+
+.myBtn {
+  margin: 30px;
+}
+
+footer {
+  margin-top: 5%;
+  color: #EEEEEE;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+}
