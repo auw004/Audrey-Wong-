@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audrey Wongs Portfolio</title>
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <a class="navbar-brand" href="#welcome">Audrey Wongs Portfolio</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ml-auto">
+                
+                <li class="nav-item"><a class="nav-link" href="#welcome">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <img id="character" src="images/character.gif" alt="character">
+
+    <div class="grass"></div>
+
+
+    <section id="welcome" class="panel panel-1 d-flex align-items-center">
+         <div class="aboutmeimg"> 
+            <img src="fruitflower.png">
+        </div>
+        <div class="aboutmeimg2"> 
+            <img src="fruitflower.png">
+        </div>
+        <div class="container text-center">
+            <h1 class="mb-3"> Welcome to Audreys Portfolio</h1>
+            <h2>Hello! My name is Audrey Wong. Throughout this portfolio you will learn more about me!</h2>
+            <a href="#about" class="btn btn-primary mt-3">Learn more</a>
+        </div>
+    </section>
+
+    <section id="about" class="panel panel-2 d-flex align-items-center">
+        <div class="codingcatimg"> 
+            <img src="codingcat.png">
+        </div>
+        <div class="aboutmetext">
+            <h3>About Me</h3>
+            <h4>I'm a student at UC San Diego, studying Business Economics. I’m interested in a job position that revolves around marketing applications in social media web development. 
+            I enjoy using interactive tools and code to help create websites and implement new ideas. Through my COGS3 class I have built a foundation for my skills in using HTML, CSS, and JavaScript.
+            This website shows some of my work throughout the Fall Quarter of 2025 and projects I’ve done in class.</h4>
+        </div>
+    </section>
+
+    <section id="projects" class="panel panel-3">
+        <div class="projectscontainer">
+            <h5>Projects</h5>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h6 class="card-title">Dice Game</h6>
+                            <p class="card-text">A fun dice game built with HTML, CSS, and JavaScript. It uses a random number generation with conditionals to determine the result and the winner of that roll.</p>
+                            <a href="dice-lab copy/dice.html" class="btn btn-primary mt-2" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h7 class="card-title">Wedding Planner</h7>
+                            <p class="card-text">A wedding planner application that helps users organize the amount of guests that need to be at each table also using JavaScript.</p>
+                            <a href="wedding planner copy/weddingplanner.html" class="btn btn-primary mt-2" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="panel panel-4">
+        <div class="container text-center">
+            <img src="images/flowersbottom.jpg" alt="">
+            <h3>Contact Me</h3>
+            <p>Here is my resume. You can find all my information there!</p>
+            <a href="resume.pdf" class="btn btn-primary" target="_blank">My Resume (PDF)</a>
+        </div>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
